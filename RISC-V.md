@@ -21,6 +21,8 @@ RV32V：向量擴展（SIMD）指令
 
 RV64G：RISC-V 的 64 位地址版本
 
+## 參考資料:
+
 https://github.com/riscv/riscv-isa-manual/releases/download/Ratified-IMAFDQC/riscv-spec-20191213.pdf
 
 https://www.edntaiwan.com/20221007nt61-5-good-things-about-risc-v/
