@@ -27,3 +27,5 @@ https://github.com/riscv/riscv-isa-manual/releases/download/Ratified-IMAFDQC/ris
 
 https://www.edntaiwan.com/20221007nt61-5-good-things-about-risc-v/
 
+https://zh.wikipedia.org/wiki/RISC-V
+
