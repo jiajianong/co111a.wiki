@@ -6,12 +6,19 @@ CPU 的指令集中的其中一種：RISC（reduced instruction set computer, �
 
 ## RISC-V 指令集
 RV32I：基礎整數指令集 (固定不變)
+
 RV32M：乘法和除法
+
 RV32F：單精度浮點操作（和 RV32D:雙精度浮點操作）
+
 RV32A：原子操作
+
 RV32C：可選的壓缩擴展 (對應 32 位元的 RV32G)
+
 RV32B：基本擴展
+
 RV32V：向量擴展（SIMD）指令
+
 RV64G：RISC-V 的 64 位地址版本
 
 https://github.com/riscv/riscv-isa-manual/releases/download/Ratified-IMAFDQC/riscv-spec-20191213.pdf
